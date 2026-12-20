@@ -1,1030 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Minjae Seo — Data &amp; Quantitative Analysis Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio of Minjae Seo: credit-risk modeling, causal inference, and reproducible data pipelines in Python, R, and Stata. Projects, research papers, and code."
-    />
-    <meta name="author" content="Minjae Seo" />
-    <meta property="og:title" content="Minjae Seo — Data &amp; Quantitative Analysis Portfolio" />
-    <meta
-      property="og:description"
-      content="Credit-risk modeling, causal inference, and reproducible data pipelines — projects, papers, and the code behind them."
-    />
-    <meta property="og:type" content="profile" />
-    <meta property="og:url" content="https://minjaeseo6603.github.io/" />
-    <meta property="og:image" content="https://minjaeseo6603.github.io/assets/images/og-card.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Minjae Seo — data and quantitative analysis portfolio" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Minjae Seo — Data &amp; Quantitative Analysis Portfolio" />
-    <meta
-      name="twitter:description"
-      content="Credit-risk modeling, causal inference, and reproducible data pipelines — projects, papers, and the code behind them."
-    />
-    <meta name="twitter:image" content="https://minjaeseo6603.github.io/assets/images/og-card.png" />
-    <link rel="canonical" href="https://minjaeseo6603.github.io/" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Minjae Seo",
-        "url": "https://minjaeseo6603.github.io/",
-        "image": "https://minjaeseo6603.github.io/assets/images/profile.jpg",
-        "jobTitle": "M.A. in Public Policy candidate",
-        "email": "mailto:minjaeseo@uchicago.edu",
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "University of California, Berkeley" }
-        ],
-        "affiliation": {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Chicago, Harris School of Public Policy"
-        },
-        "knowsAbout": [
-          "Data analysis",
-          "Causal inference",
-          "Credit risk modeling",
-          "Econometrics",
-          "Machine learning",
-          "Python",
-          "R",
-          "Stata",
-          "SQL"
-        ],
-        "sameAs": [
-          "https://github.com/minjaeseo6603",
-          "https://www.linkedin.com/in/minjae-seo-6915b31b5/"
-        ]
-      }
-    </script>
-    <link rel="icon" href="assets/images/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" href="assets/images/favicon-32x32.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <div class="shell">
-      <!-- ───────────────────────── RAIL ───────────────────────── -->
-      <header class="rail">
-        <div class="rail-inner">
-          <div class="rail-id">
-            <img class="rail-portrait" src="assets/images/profile.jpg" alt="Minjae Seo" width="88" height="110" />
-            <a class="rail-name" href="#top">Minjae&nbsp;Seo</a>
-            <p class="rail-role">
-              M.A. in Public Policy candidate<br />
-              Harris School, University of Chicago
-            </p>
-          </div>
-
-          <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-nav">
-            <span class="rail-toggle-label">Contents</span>
-            <span class="rail-toggle-mark" aria-hidden="true"></span>
-          </button>
-
-          <nav id="rail-nav" class="rail-nav" aria-label="Sections">
-            <a href="#projects"><span class="nav-num">01</span> Selected projects</a>
-            <a href="#papers"><span class="nav-num">02</span> Research papers</a>
-            <a href="#experience"><span class="nav-num">03</span> Experience</a>
-            <a href="#methods"><span class="nav-num">04</span> Methods &amp; tools</a>
-            <a href="#teaching"><span class="nav-num">05</span> Teaching &amp; service</a>
-            <a href="#contact"><span class="nav-num">06</span> Contact</a>
-          </nav>
-
-          <div class="rail-foot">
-            <a class="cv-link" href="assets/docs/Seo_Minjae_CV.pdf">
-              Curriculum vitae
-              <span class="cv-meta">PDF</span>
-            </a>
-            <ul class="rail-contact">
-              <li><a href="mailto:minjaeseo@uchicago.edu">minjaeseo@uchicago.edu</a></li>
-              <li><a href="https://github.com/minjaeseo6603" rel="noreferrer">GitHub</a></li>
-              <li>
-                <a href="https://www.linkedin.com/in/minjae-seo-6915b31b5/" rel="noreferrer">LinkedIn</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </header>
-
-      <!-- ───────────────────────── MAIN ───────────────────────── -->
-      <main id="main" class="content">
-        <!-- Lede -->
-        <section id="top" class="lede">
-          <p class="eyebrow">Data analysis · Causal inference · Credit &amp; household finance</p>
-          <h1>Numbers that hold up when someone checks.</h1>
-          <div class="lede-body">
-            <p>
-              I am a Master of Arts in Public Policy candidate at the University of Chicago Harris
-              School, with a Certificate in Research Methods and a B.A. in Statistics from UC
-              Berkeley. I build the whole path from raw files to a number someone else can
-              reproduce &mdash; cleaning and merging the source data, choosing an estimator that
-              survives its own diagnostics, and shipping the code that produced it.
-            </p>
-            <p>
-              That discipline does not change with the subject. Recent work runs from default
-              prediction under class imbalance and post-deployment drift, through bond pricing and
-              household borrowing, to the question of what an experiment can identify in the first
-              place &mdash; and where it can only report a range.
-            </p>
-          </div>
-
-          <dl class="standing">
-            <div>
-              <dt>Open to</dt>
-              <dd>Data analyst · data scientist · financial analyst roles</dd>
-            </div>
-            <div>
-              <dt>Based in</dt>
-              <dd>Chicago, IL</dd>
-            </div>
-            <div>
-              <dt>Works in</dt>
-              <dd>Python · R · Stata · SQL</dd>
-            </div>
-            <div>
-              <dt>Expected</dt>
-              <dd>M.A., June 2027</dd>
-            </div>
-          </dl>
-
-          <ul class="capability">
-            <li>
-              <span class="cap-figure">14.5M</span>
-              <span class="cap-text">
-                cells in the largest panel I have built &mdash; Revelio Labs job postings joined to
-                Compustat fundamentals across 2018&ndash;2025, assembled for the AI-exposure study.
-              </span>
-            </li>
-            <li>
-              <span class="cap-figure">8</span>
-              <span class="cap-text">
-                identification and modeling strategies in completed work: DiD, triple difference,
-                regression discontinuity, IV, synthetic control, matching and weighting
-                (PSM / IPW / AIPW), partial identification, and randomized trials.
-              </span>
-            </li>
-            <li>
-              <span class="cap-figure">17</span>
-              <span class="cap-text">
-                projects, reports, and replication packages linked here &mdash; each shipping the
-                write-up and, where the data permit, the code that produced it.
-              </span>
-            </li>
-          </ul>
-        </section>
-
-        <!-- ─────────────── 01 · SELECTED PROJECTS ─────────────── -->
-        <section id="projects" class="section">
-          <h2 class="section-head">
-            <span class="section-num">01</span>
-            <span class="section-title">Selected projects</span>
-            <span class="section-rule" aria-hidden="true"></span>
-            <span class="section-count">Thirteen</span>
-          </h2>
-          <p class="section-intro">
-            Thirteen projects, grouped by field. Each one states the question, the method, the data,
-            and what actually came out &mdash; with the write-up and, where the data permit, the code
-            that produced it.
-          </p>
-
-          <div class="filters" role="group" aria-label="Filter research by field">
-            <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All <span class="chip-n">13</span></button>
-            <button type="button" class="chip" data-filter="health" aria-pressed="false">Health &amp; policy <span class="chip-n">6</span></button>
-            <button type="button" class="chip" data-filter="finance" aria-pressed="false">Finance &amp; credit <span class="chip-n">4</span></button>
-            <button type="button" class="chip" data-filter="methods" aria-pressed="false">ML &amp; methods <span class="chip-n">3</span></button>
-          </div>
-
-          <!-- Group A -->
-          <h3 class="group-head" data-group="health">Health &amp; social policy</h3>
-          <ol class="works" data-group="health">
-            <li class="work">
-              <p class="work-when">2025</p>
-              <h4>Answering Causal Questions Using Natural Experiments in Observational Field Studies</h4>
-              <p class="work-desc">
-                China's Huai River policy draws a geographic line: cities north of it receive winter
-                district heating, cities south of it do not. A sharp regression discontinuity at the
-                33°N threshold turns that line into a natural experiment for indoor temperature and
-                occupant comfort. The paper also shows why it matters &mdash; conventional correlational
-                analysis of the same data flips sign between whole-group and subgroup samples.
-              </p>
-              <p class="work-result">
-                <span class="result-figure">+4.4 °C</span> indoor operative temperature ·
-                <span class="result-figure">+0.6</span> thermal sensation vote · 32-city north/south panel
-              </p>
-              <p class="work-meta">
-                <span>Sharp RD at 33°N</span><span>Chinese Thermal Comfort Dataset</span><span>rdrobust · R · WLS with city fixed effects</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/papers/huai_river_rd.pdf">Paper</a>
-                <span class="link-aside">Contributed analysis; acknowledged in the published version with Ruiji Sun</span>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2024</p>
-              <h4>Which Groups Benefited Most from the 2006 Massachusetts Health Care Reform?</h4>
-              <p class="work-desc">
-                A difference-in-differences event study of the 2006 Massachusetts reform using CPS
-                microdata with New England states as controls, reading heterogeneity by income and
-                age rather than reporting a single average.
-              </p>
-              <p class="work-result">
-                <span class="result-figure">≈5 p.p.</span> fall in uninsurance · N = 180,839 person-years ·
-                larger gains for low-income and younger adults
-              </p>
-              <p class="work-meta">
-                <span>Event-study DiD</span><span>CPS microdata, 2001&ndash;2013</span><span>Subgroup heterogeneity</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/econometricsgame_ma_reform.pdf">Write-up</a>
-                <a href="https://github.com/minjaeSeo6603/WritingSample" rel="noreferrer">Code</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2024</p>
-              <h4>
-                The Effect of the Affordable Care Act on Educational Outcomes among Lower-Income
-                Adults, 2003&ndash;2018
-              </h4>
-              <p class="work-desc">
-                Undergraduate thesis estimating whether Medicaid eligibility under the ACA moved
-                educational attainment for lower-income adults, comparing expansion and
-                non-expansion states under a difference-in-differences instrumental-variable design.
-                The write-up is candid that unobserved confounders moving alongside the expansion
-                limit how far the estimates can be pushed.
-              </p>
-              <p class="work-result">
-                Expansion versus non-expansion states, 2003&ndash;2018 &middot; estimates reported as suggestive
-                rather than conclusive, with unobserved confounders moving alongside the expansion
-                named as the binding limit
-              </p>
-              <p class="work-meta">
-                <span>DiD-IV (DDIV)</span><span>State expansion status, 2003&ndash;2018</span><span>ECON 191, UC Berkeley</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/papers/aca_medicaid_education.pdf">Thesis</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Group Therapy and Depression in Rural Ghana</h4>
-              <p class="work-desc">
-                Analysis of a randomized controlled trial testing whether group therapy sessions
-                reduce depression, with treatment-effect heterogeneity by gender treated as a primary
-                question rather than an appendix.
-              </p>
-              <p class="work-result">
-                <span class="result-figure">&minus;0.54</span> points on the Kessler-10 · p = 0.001 ·
-                concentrated among women
-              </p>
-              <p class="work-meta">
-                <span>RCT</span><span>Stata</span><span>Mental health policy</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/rct_ghana_group_therapy.pdf">Write-up</a>
-                <a href="https://github.com/minjaeSeo6603/RCT" rel="noreferrer">Code</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2025</p>
-              <h4>Investigating the Allocation of Hill-Burton Funding Across States</h4>
-              <p class="work-desc">
-                Did the statutory Hill-Burton formula actually predict where hospital construction
-                money went? A 48-state panel tests the formula against realized allocations and
-                examines whether the statutory caps bound in practice.
-              </p>
-              <p class="work-result">
-                Formula strongly predictive · lower cap binding · upper cap non-binding · 48 states, 1947&ndash;1964
-              </p>
-              <p class="work-meta">
-                <span>Panel fixed effects</span><span>State-year allocations</span><span>Stata</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/stata_project_writeup.pdf">Write-up</a>
-                <a href="assets/code/stata_project_analysis.do">Do-file</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Advertising Campaigns, Vaccine Uptake, and Hesitancy</h4>
-              <p class="work-desc">
-                A design-stage simulation of a three-arm randomized messaging campaign &mdash;
-                reason-based, emotion-based, and control &mdash; used to check power and estimator
-                behavior before any field deployment.
-              </p>
-              <p class="work-result">
-                5,000 participants · 1:1:1 randomization · 10% attrition · logit, ANOVA, and
-                treatment &times; education interactions
-              </p>
-              <p class="work-meta">
-                <span>RCT simulation</span><span>R · Quarto</span><span>Conditional effects by education</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/r_project_writeup.pdf">Write-up</a>
-                <a href="https://github.com/minjaeSeo6603/Samplecode" rel="noreferrer">Code</a>
-              </p>
-            </li>
-          </ol>
-
-          <!-- Group B -->
-          <h3 class="group-head" data-group="finance">Finance, credit &amp; markets</h3>
-          <ol class="works" data-group="finance">
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Retail Credit Default: Feature Selection, Class Imbalance, and Drift</h4>
-              <p class="work-desc">
-                A data-science case study on predicting loan default among retail banking customers,
-                organized around the three things that actually break a credit model rather than
-                around model accuracy: a hundred-plus correlated features, a positive class too rare
-                for accuracy to mean anything, and performance that decays after deployment.
-              </p>
-              <p class="work-result">
-                L1 regularization for selection under multicollinearity ·
-                <span class="result-figure">5.4%</span> default rate handled with SMOTE and
-                cost-sensitive learning, scored on F1 and AUCPR instead of accuracy ·
-                concept-drift detection with an explicit retraining policy
-              </p>
-              <p class="work-meta">
-                <span>Binary classification</span><span>Python · scikit-learn</span><span>Lasso · SMOTE · PR curves · drift monitoring</span>
-              </p>
-              <p class="work-links">
-                <a href="https://github.com/minjaeSeo6603/hanwhafinance" rel="noreferrer">Notebooks &amp; figures</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Attitudes Toward Debt and Household Borrowing Behavior, SCF 2010&ndash;2022</h4>
-              <p class="work-desc">
-                Do stated attitudes toward debt carry information about how much households actually
-                borrow? Repeated cross-sections from the Survey of Consumer Finances, survey-weighted
-                and inflation-adjusted, show attitudes shifting toward debt acceptance and that shift
-                surviving controls for income, age, education, wealth, and existing debt burden. The
-                analysis is explicitly associational and says so.
-              </p>
-              <p class="work-result">
-                &ldquo;Debt is a good idea&rdquo; share <span class="result-figure">21.9% → 26.5%</span> ·
-                least-to-most favorable attitude associated with
-                <span class="result-figure">+$24,232</span> in debt (2022 dollars)
-              </p>
-              <p class="work-meta">
-                <span>Survey-weighted regression</span><span>SCF 2010, 2016, 2022</span><span>Python · Quarto · one-command pipeline</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/seo_writing_sample_2026.pdf">Writing sample</a>
-                <a href="https://github.com/minjaeSeo6603/Finance_Sample" rel="noreferrer">Code</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2024–25</p>
-              <h4>Right to Repair, Trade-Ins, and Durable-Goods Markets</h4>
-              <p class="work-desc">
-                URAP research on Massachusetts' Right to Repair law, using household expenditure data
-                and a difference-in-differences design against all other states. Vehicle service and
-                parts spending rose in the year of passage and then trended down &mdash; the decline
-                traced to falling repair costs as third-party shops entered the market.
-              </p>
-              <p class="work-result">
-                Vehicle service and parts spending rose in the year of passage, then trended down &middot; decline
-                traced to falling repair prices as third-party shops entered
-              </p>
-              <p class="work-meta">
-                <span>DiD · synthetic control</span><span>Consumer Expenditure Survey</span><span>UC Berkeley URAP</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/visualization_analysis_minjae_seo.pdf">Report</a>
-                <a href="assets/docs/rtr_business_writing_sample.pdf">Policy write-up</a>
-                <a href="assets/docs/rtr_urap_short_report.ipynb">Notebook</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Credit Valuation Case Study: Default Risk in a Corporate Bond</h4>
-              <p class="work-desc">
-                Pricing and risk decomposition for a five-year unsecured corporate bond with a 6%
-                coupon against a flat 4% Treasury curve and a 5% conditional annual default
-                probability, with Monte Carlo simulation and sensitivity analysis over hazard and
-                recovery rates.
-              </p>
-              <p class="work-result">
-                Priced under zero recovery and again at a recovery of 70 · credit spread decomposed
-                against the flat curve · Monte Carlo distribution with hazard-rate and recovery
-                sensitivity surfaces
-              </p>
-              <p class="work-meta">
-                <span>Monte Carlo · hazard-rate model</span><span>Spread surface · recovery sensitivity</span><span>Python · Quarto · React</span>
-              </p>
-              <p class="work-links">
-                <a href="https://github.com/minjaeSeo6603/FICC" rel="noreferrer">Analysis &amp; report</a>
-                <a href="https://github.com/minjaeSeo6603/credit-insights-dashboard" rel="noreferrer">Interactive dashboard</a>
-              </p>
-            </li>
-          </ol>
-
-          <!-- Group C -->
-          <h3 class="group-head" data-group="methods">Machine learning, methods &amp; tooling</h3>
-          <ol class="works" data-group="methods">
-            <li class="work">
-              <p class="work-when">2024</p>
-              <h4>Adaptive Estimation for Nonparametric Treatments in Double Machine Learning</h4>
-              <p class="work-desc">
-                Standard double machine learning asks the researcher to specify how a continuous
-                treatment maps to the outcome. This paper removes that requirement: it selects the
-                second-stage mapping adaptively from a sieve space via generalized cross-validation,
-                establishes the asymptotic properties of the resulting estimator, and demonstrates
-                consistency through Monte Carlo simulation &mdash; keeping valid inference while
-                eliminating a researcher degree of freedom.
-              </p>
-              <p class="work-result">
-                Second-stage mapping selected from a sieve space by generalized cross-validation &middot;
-                asymptotic properties established &middot; consistency demonstrated by Monte Carlo
-              </p>
-              <p class="work-meta">
-                <span>Double/debiased ML · sieve estimation</span><span>Adaptive cross-validation · post-selection inference</span><span>Monte Carlo</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/adaptive_dml_report.pdf">Technical report</a>
-                <a href="assets/code/adaptive_dml_simulation_setup.py">Simulation code</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Inherited Trust and Economic Development &mdash; Replication</h4>
-              <p class="work-desc">
-                A full replication package linking micro-level inherited-trust estimation to
-                macro-level growth analysis in a single reproducible R and Quarto workflow, with
-                quick-check and full-run execution modes so a reviewer can verify a claim without
-                rerunning everything.
-              </p>
-              <p class="work-result">
-                35+ model specifications · 15 tables · 10 figures produced in one pass
-              </p>
-              <p class="work-meta">
-                <span>Replication</span><span>R · Quarto · Stata</span><span>Development &amp; growth</span>
-              </p>
-              <p class="work-links">
-                <a href="assets/docs/inherited_trust_analysis.pdf">Write-up</a>
-                <a href="assets/code/inherited_trust_analysis.qmd">Source</a>
-              </p>
-            </li>
-
-            <li class="work">
-              <p class="work-when">2026</p>
-              <h4>Reproducible Economics Research Agent</h4>
-              <p class="work-desc">
-                A pipeline for drafting an empirical paper with a local AI assistant that cannot
-                invent results. Each of six stages is followed by a plain Python check that halts the
-                run on a fabricated citation, an invented coefficient, or a silently broken merge, and
-                two judgment calls are reserved for a human. Every number in the output traces back to
-                a saved file.
-              </p>
-              <p class="work-result">
-                Six pipeline stages, each gated by a plain Python check that halts the run on a fabricated
-                citation, an invented coefficient, or a silently broken merge
-              </p>
-              <p class="work-meta">
-                <span>Research tooling</span><span>Python · verification gates</span><span>Documented walkthrough</span>
-              </p>
-              <p class="work-links">
-                <a href="https://github.com/minjaeSeo6603/economics-research-agent" rel="noreferrer">Repository</a>
-              </p>
-            </li>
-          </ol>
-        </section>
-
-        <!-- ─────────────── 02 · RESEARCH PAPERS ─────────────── -->
-        <section id="papers" class="section">
-          <h2 class="section-head">
-            <span class="section-num">02</span>
-            <span class="section-title">Research papers</span>
-            <span class="section-rule" aria-hidden="true"></span>
-            <span class="section-count">Four</span>
-          </h2>
-
-          <!-- WP 1 -->
-          <article class="paper">
-            <div class="paper-head">
-              <h3>
-                Robustness of Treatment Effects between Common and Heterogeneous Treatment Effects
-              </h3>
-              <p class="paper-status"><span class="status-dot" aria-hidden="true"></span> Working paper &middot; July 2026</p>
-            </div>
-            <p class="paper-abstract">
-              A randomized experiment identifies the two marginal distributions of the potential
-              outcomes, but nothing about their joint law. By Sklar's theorem the dependence between
-              them lives in a copula that the data leave completely unrestricted &mdash; and every
-              object that describes heterogeneity is a functional of that unidentified joint: the
-              distribution of individual effects, its dispersion, the fraction made worse off, rank
-              preservation itself. Assuming a common effect is therefore not an innocuous
-              simplification. It is the selection of one copula out of a class the experiment cannot
-              distinguish. This paper declines that selection and reports the identified set instead.
-            </p>
-
-            <p class="paper-note">
-              A single proposition then yields three regimes, according to what the marginals alone
-              permit. When they are identical and non-degenerate, homogeneity and maximal
-              heterogeneity are observationally equivalent and the experiment cannot separate them.
-              When they are not a location shift, heterogeneity is <em>forced</em>: a program can
-              raise average earnings while the Fréchet floor guarantees a strictly positive mass of
-              people made worse off. When a marginal is degenerate, the Fréchet class collapses to a
-              single point and a common effect becomes identified rather than assumed &mdash;
-              identification bought by ceilings and floors, not by any assumption about dependence.
-            </p>
-
-            <!-- Interactive: the paper's own arithmetic -->
-            <figure class="explorer" id="copula-explorer">
-              <figcaption>
-                <span class="explorer-eyebrow">Interactive &mdash; the copula gap</span>
-                <span class="explorer-sub">
-                  Set the two success rates an experiment would report. Both are point-identified.
-                  The fraction actually harmed is not &mdash; it is only ever a set.
-                </span>
-              </figcaption>
-
-              <div class="explorer-presets" role="group" aria-label="Worked cases from the paper">
-                <button type="button" data-p0="50" data-p1="50">Case&nbsp;1 &middot; identical marginals</button>
-                <button type="button" data-p0="80" data-p1="70">Case&nbsp;2 &middot; not a location shift</button>
-                <button type="button" data-p0="98" data-p1="98">Case&nbsp;3 &middot; near-degenerate</button>
-              </div>
-
-              <div class="explorer-controls">
-                <label for="ctl-p0">
-                  <span class="ctl-name">Control success rate <span class="sym">p<sub>0</sub></span></span>
-                  <input type="range" id="ctl-p0" min="0" max="100" step="1" value="80" />
-                  <output for="ctl-p0" id="out-p0">0.80</output>
-                </label>
-                <label for="ctl-p1">
-                  <span class="ctl-name">Treated success rate <span class="sym">p<sub>1</sub></span></span>
-                  <input type="range" id="ctl-p1" min="0" max="100" step="1" value="70" />
-                  <output for="ctl-p1" id="out-p1">0.70</output>
-                </label>
-              </div>
-
-              <dl class="explorer-readout">
-                <div>
-                  <dt>Average effect <span class="sym">&tau;</span></dt>
-                  <dd><span class="ro-val" id="out-tau">&minus;0.10</span> <span class="ro-note">point-identified</span></dd>
-                </div>
-                <div>
-                  <dt>Harmed fraction <span class="sym">&pi;<sub>&minus;</sub></span></dt>
-                  <dd><span class="ro-val" id="out-pi">[0.10, 0.30]</span> <span class="ro-note">identified set</span></dd>
-                </div>
-              </dl>
-
-              <div class="explorer-track" aria-hidden="true">
-                <span class="xt-line"></span>
-                <span class="xt-band" id="xt-band"></span>
-                <span class="xt-tick xt-0">0</span>
-                <span class="xt-tick xt-1">1</span>
-              </div>
-
-              <p class="explorer-verdict" id="out-verdict"></p>
-              <p class="sr-only" role="status" aria-live="polite" id="out-live"></p>
-            </figure>
-
-            <dl class="paper-meta">
-              <div><dt>Design</dt><dd>Partial identification &mdash; sharp bounds, no point estimate</dd></div>
-              <div><dt>Tools</dt><dd>Sklar's theorem · Fréchet&ndash;Hoeffding · Makarov bounds</dd></div>
-              <div><dt>Result</dt><dd>One proposition, three regimes: undetermined, forced, or collapsed</dd></div>
-            </dl>
-
-            <p class="paper-links">
-              <a class="link-primary" href="assets/papers/treatment_effect_heterogeneity_bounds.pdf">Read the paper</a>
-            </p>
-          </article>
-
-          <!-- WP 2 -->
-          <article class="paper">
-            <div class="paper-head">
-              <h3>Impact of AI Exposure on Labor Demand: Firm-Size Heterogeneity</h3>
-              <p class="paper-status"><span class="status-dot" aria-hidden="true"></span> Working paper &middot; May 2026</p>
-            </div>
-            <p class="paper-abstract">
-              The November 2022 release of ChatGPT was the first general-purpose deployment of a
-              language model able to substitute for cognitive labor at scale. This paper asks whether
-              that shock reshaped hiring, and whether the response was symmetric across the
-              firm-size distribution. The triple-difference design exploits three margins:
-              occupation-level LLM exposure, within-industry firm size, and the pre/post-ChatGPT
-              split, on a 14.5-million-cell panel of U.S. public-firm job postings from Revelio Labs
-              merged to Compustat fundamentals, 2018&ndash;2025.
-            </p>
-
-            <figure class="estimate">
-              <figcaption>Triple interaction: AI exposure &times; large firm &times; post-ChatGPT</figcaption>
-              <div class="estimate-track" style="--lo: 44.8%; --hi: 87.8%; --pt: 66.3%; --zero: 50%">
-                <span class="track-line" aria-hidden="true"></span>
-                <span class="track-zero" aria-hidden="true"></span>
-                <span class="track-interval" aria-hidden="true"></span>
-                <span class="track-point" aria-hidden="true"></span>
-              </div>
-              <p class="estimate-read">
-                <span class="estimate-value">+0.065</span>
-                <span class="estimate-note">95% CI [&minus;0.021, +0.151] &middot; p = 0.14 &mdash; not distinguishable from zero</span>
-              </p>
-            </figure>
-
-            <p class="paper-note">
-              Within-size coefficients are sharply negative at both small (&minus;0.211, SE 0.033) and
-              large (&minus;0.146, SE 0.026) firms. The triple interaction runs against the prior that
-              large firms lead in IT adoption, but the interval covers zero and the design cannot yet
-              reject a null. Next steps extend the outcome to separation rates and WARN-Act layoffs,
-              add PPML as a robustness check on the log(&middot;&nbsp;+&nbsp;1) specification, and test
-              alternative exposure measures and treatment dates.
-            </p>
-
-            <dl class="paper-meta">
-              <div><dt>Design</dt><dd>Triple difference (DDD)</dd></div>
-              <div><dt>Data</dt><dd>Revelio Labs postings · Compustat · Eloundou LLM exposure</dd></div>
-              <div><dt>Panel</dt><dd>14.5M cells · U.S. public firms · 2018&ndash;2025</dd></div>
-            </dl>
-
-            <p class="paper-links">
-              <a class="link-primary" href="assets/papers/ai_exposure_firm_size.pdf">Read the paper</a>
-            </p>
-          </article>
-
-          <!-- WP 3 -->
-          <article class="paper">
-            <div class="paper-head">
-              <h3>
-                Channels of Negative Earnings for Community-College Transfer Students: A
-                Selection-and-Mediation Analysis in NLSY97
-              </h3>
-              <p class="paper-status"><span class="status-dot" aria-hidden="true"></span> Working paper &middot; May 2026</p>
-            </div>
-            <p class="paper-abstract">
-              Two-to-four-year transfer students earn less than direct-entry BA holders, but the size
-              of that gap and the channel behind it are both contested. Using the NLSY97 cohort, this
-              paper estimates the transfer wage penalty conditional on BA completion under a
-              Heckman-style selection-on-observables design augmented with the 1997 Achenbach
-              Behavior Problems Index, then tests post-treatment mental health as a mediator under
-              both Baron&ndash;Kenny and ACME frameworks.
-            </p>
-
-            <figure class="estimate">
-              <figcaption>Annual earnings penalty &mdash; five estimators</figcaption>
-              <div class="estimate-track" style="--lo: 18.6%; --hi: 40.1%; --pt: 18.6%; --zero: 83.3%">
-                <span class="track-line" aria-hidden="true"></span>
-                <span class="track-zero" aria-hidden="true"></span>
-                <span class="track-interval" aria-hidden="true"></span>
-                <span class="track-point" aria-hidden="true"></span>
-              </div>
-              <p class="estimate-read">
-                <span class="estimate-value">&minus;$7,770/yr</span>
-                <span class="estimate-note">
-                  IPW · p = 0.048 · N = 2,306 &mdash; estimator range &minus;$7,770 to &minus;$5,189
-                  across OLS, 1:1 and 1:3 PSM, IPW, and AIPW
-                </span>
-              </p>
-            </figure>
-
-            <p class="paper-note">
-              Two findings carry the paper. The IPW estimate lands close to the &minus;$7,000
-              administrative benchmark in Miller (2026). And a previously reported non-cognitive
-              control effect turns out to be a sample-composition artifact: holding the sample fixed
-              at N&nbsp;=&nbsp;740 cuts the Achenbach attenuation from 27.5% to 4.5%. The mediated
-              effect through mental health is a precise null at the available sample size.
-            </p>
-
-            <dl class="paper-meta">
-              <div><dt>Design</dt><dd>Selection on observables · PSM · IPW · AIPW · ACME mediation</dd></div>
-              <div><dt>Data</dt><dd>NLSY97 (born 1980&ndash;1984) · MHI-5 2004/2006/2008</dd></div>
-              <div><dt>Code</dt><dd>Full replication package in R</dd></div>
-            </dl>
-
-            <p class="paper-links">
-              <a class="link-primary" href="https://github.com/minjaeSeo6603/Mediation_Analysis-stem-transfer" rel="noreferrer">Replication package</a>
-              <span class="link-aside">Draft available on request</span>
-            </p>
-          </article>
-
-          <!-- WP 4 -->
-          <article class="paper">
-            <div class="paper-head">
-              <h3>
-                Intergenerational Income Mobility and Private Education in South Korea, 1998&ndash;2024
-              </h3>
-              <p class="paper-status"><span class="status-dot" aria-hidden="true"></span> Working paper &middot; April 2026</p>
-            </div>
-            <p class="paper-abstract">
-              A cohort analysis of income persistence across the 1960&ndash;2000 birth cohorts, built
-              on waves 1&ndash;27 of the Korean Labor and Income Panel Study and a rigorously
-              deduplicated sample of 5,388 children, one observation each. The paper is as much about
-              lifecycle bias as about mobility: the apparent decline in persistence across cohorts is
-              contaminated at both ends, upward for early cohorts observed at parental ages 55&ndash;65
-              and downward for late cohorts observed at 25&ndash;30, so the trend is read as suggestive
-              rather than structural.
-            </p>
-
-            <figure class="estimate">
-              <figcaption>Baseline intergenerational income elasticity</figcaption>
-              <div class="estimate-track" style="--lo: 35%; --hi: 52.3%; --pt: 43.7%; --zero: 0%">
-                <span class="track-line" aria-hidden="true"></span>
-                <span class="track-zero" aria-hidden="true"></span>
-                <span class="track-interval" aria-hidden="true"></span>
-                <span class="track-point" aria-hidden="true"></span>
-              </div>
-              <p class="estimate-read">
-                <span class="estimate-value">IGE 0.131</span>
-                <span class="estimate-note">
-                  clustered SE 0.013 · 0.178 with parental age and cohort controls · rank&ndash;rank
-                  slope 0.163 · 0.154 for the lifecycle-adjusted core sample
-                </span>
-              </p>
-            </figure>
-
-            <p class="paper-note">
-              Daughters show roughly twice the elasticity of sons &mdash; a margin the existing Korean
-              literature, focused on sons, has passed over. Quantile regression puts persistence
-              highest at the bottom of the distribution (0.161 at the 10th percentile against 0.057 at
-              the 90th), and the regional ordering runs Capital Region &gt; Metropolitan &gt; Province.
-            </p>
-
-            <p class="paper-note">
-              <strong>Step 2</strong> asks why those regional gradients exist and how regional private
-              education markets and CSAT competition sustain them. Subtracting initial log income from
-              both sides of the IGE equation yields a growth-rate form algebraically equivalent to the
-              cross-regional regression of Durlauf, Kourtellos and Minkin (2001); their
-              varying-coefficient strategy is adopted with regional average CSAT scores as the
-              smoothing variable. Inference uses wild cluster bootstrap throughout, given only
-              J&nbsp;=&nbsp;12&ndash;17 regional clusters.
-            </p>
-
-            <dl class="paper-meta">
-              <div><dt>Design</dt><dd>IGE · rank&ndash;rank · quantile regression · varying-coefficient IGE</dd></div>
-              <div><dt>Data</dt><dd>KLIPS waves 1&ndash;27 (1998&ndash;2024) · N = 5,388</dd></div>
-              <div><dt>Inference</dt><dd>Wild cluster bootstrap (Cameron, Gelbach &amp; Miller 2008)</dd></div>
-            </dl>
-
-            <p class="paper-links">
-              <a class="link-primary" href="assets/papers/korea_income_mobility.pdf">Step 1 &mdash; long-run trends</a>
-              <a class="link-primary" href="assets/papers/korea_income_mobility_step2.pdf">Step 2 &mdash; regional heterogeneity</a>
-            </p>
-          </article>
-
-          <!-- Proposal -->
-          <aside class="proposal">
-            <p class="proposal-label">In development</p>
-            <h3>How Does AI Advice Actually Help? Exploratory Fieldwork in Rural Tanzania</h3>
-            <p>
-              A proposed randomized study of AI-delivered advice in high-stakes decisions &mdash;
-              major borrowing, whether to seek hospital care, whether to leave an unsafe home &mdash;
-              among rural households with thin advisory coverage. Rural Tanzania is one of the few
-              remaining settings where first exposure to AI can still be randomized before diffusion
-              closes the counterfactual. The sign is treated as genuinely open: advice can relieve
-              decision burden or raise anxiety and displace agency.
-            </p>
-            <p class="proposal-meta">
-              Weiss Fund for Research in Development Economics · exploratory travel proposal · 2026
-            </p>
-          </aside>
-        </section>
-
-        <!-- ─────────────── 03 · EXPERIENCE ─────────────── -->
-        <section id="experience" class="section">
-          <h2 class="section-head">
-            <span class="section-num">03</span>
-            <span class="section-title">Experience</span>
-            <span class="section-rule" aria-hidden="true"></span>
-            <span class="section-count">Five</span>
-          </h2>
-
-          <h3 class="group-head">Research</h3>
-          <ol class="positions">
-            <li class="position">
-              <p class="position-when">Sep 2025&ndash;May 2026</p>
-              <div class="position-body">
-                <h3>Research Assistant</h3>
-                <p class="position-where">University of Chicago</p>
-                <p>
-                  Estimated the wage gap between two-to-four-year transfer students and direct-entry
-                  BA holders in the NLSY97 using OLS and inverse-propensity weighting, and showed that
-                  a previously reported non-cognitive control effect was a sample-composition
-                  artifact. Work is written up as
-                  <em>Channels of Negative Earnings for Community-College Transfer Students</em>.
-                </p>
-              </div>
-            </li>
-
-            <li class="position">
-              <p class="position-when">Jan 2024&ndash;Feb 2025</p>
-              <div class="position-body">
-                <h3>Research Assistant</h3>
-                <p class="position-where">University of California, Berkeley</p>
-                <p>
-                  Assembled a 32-city north/south panel from the Chinese Thermal Comfort Dataset for a
-                  sharp regression discontinuity at the 33°N heating-policy boundary, and estimated the
-                  effect of district heating on indoor temperature using weighted least squares with
-                  city fixed effects and polynomial trends. Separately analyzed household expenditure
-                  under a difference-in-differences and synthetic-control framework to evaluate
-                  Massachusetts' Right to Repair law.
-                </p>
-              </div>
-            </li>
-
-          </ol>
-
-          <h3 class="group-head">Industry &amp; applied</h3>
-          <ol class="positions">
-            <li class="position">
-              <p class="position-when">Jun&ndash;Aug 2026</p>
-              <div class="position-body">
-                <h3>Research Analyst Intern</h3>
-                <p class="position-where">World Bank &middot; Washington, DC</p>
-              </div>
-            </li>
-
-            <li class="position">
-              <p class="position-when">Mar&ndash;May 2025</p>
-              <div class="position-body">
-                <h3>AI Intern</h3>
-                <p class="position-where">YCX &middot; Remote</p>
-                <p>
-                  Built and deployed a Know-Your-Business compliance system using multi-agent
-                  orchestration, LLM integration, and targeted web scraping, automating regulatory due
-                  diligence in production. Extended firm-level coverage to 300+ entities, a 40%
-                  increase, through a modular pipeline combining open-web sources, corporate filings,
-                  and structured model output.
-                </p>
-              </div>
-            </li>
-
-            <li class="position">
-              <p class="position-when">Jul 2024&ndash;Mar 2025</p>
-              <div class="position-body">
-                <h3>Quantitative Research Intern</h3>
-                <p class="position-where">Global Key Advisors &middot; Hybrid</p>
-                <p>
-                  Merged SEC Form 4, CRSP, and Refinitiv data across the Fama&ndash;French 48
-                  industries and built reusable extraction and ROI-tracking pipelines feeding the
-                  team's backtests. Constructed event-time abnormal-return signals around
-                  insider-trading filings to test whether disclosure rules left exploitable alpha,
-                  benchmarked against Fama&ndash;French factors.
-                </p>
-              </div>
-            </li>
-          </ol>
-        </section>
-
-        <!-- ─────────────── 04 · METHODS & TOOLS ─────────────── -->
-        <section id="methods" class="section">
-          <h2 class="section-head">
-            <span class="section-num">04</span>
-            <span class="section-title">Methods &amp; tools</span>
-            <span class="section-rule" aria-hidden="true"></span>
-          </h2>
-
-          <dl class="toolkit">
-            <div>
-              <dt>Identification</dt>
-              <dd>
-                Difference-in-differences and triple difference · regression discontinuity ·
-                instrumental variables · synthetic control · panel and fixed-effects models ·
-                partial identification and bounds · randomized trials
-              </dd>
-            </div>
-            <div>
-              <dt>Causal machine learning</dt>
-              <dd>
-                Double/debiased machine learning · sieve and nonparametric estimation ·
-                propensity-score matching, IPW, and AIPW · mediation analysis (Baron&ndash;Kenny,
-                ACME) · Monte Carlo simulation design
-              </dd>
-            </div>
-            <div>
-              <dt>Programming</dt>
-              <dd>Python · R · Stata · SQL · C · MATLAB · SAS</dd>
-            </div>
-            <div>
-              <dt>Data engineering</dt>
-              <dd>
-                Chunked SQL and ETL on large panels · AWS · pandas and NumPy · Git · Quarto ·
-                Tableau and Power BI
-              </dd>
-            </div>
-            <div>
-              <dt>Coursework</dt>
-              <dd>
-                PhD Applied Econometrics I&ndash;III · PhD Advanced Microeconomics I&ndash;II · PhD
-                Game Theory · Analysis in ℝⁿ · Modern Statistical Prediction &amp; Machine Learning ·
-                Causal Inference
-              </dd>
-            </div>
-          </dl>
-        </section>
-
-        <!-- ─────────────── 05 · TEACHING & SERVICE ─────────────── -->
-        <section id="teaching" class="section">
-          <h2 class="section-head">
-            <span class="section-num">05</span>
-            <span class="section-title">Teaching &amp; service</span>
-            <span class="section-rule" aria-hidden="true"></span>
-            <span class="section-count">Three</span>
-          </h2>
-
-          <ol class="positions">
-            <li class="position">
-              <p class="position-when">Sep&ndash;Dec 2025</p>
-              <div class="position-body">
-                <h3>Graduate Teaching Assistant, Mathematical Foundations of Machine Learning</h3>
-                <p class="position-where">University of Chicago</p>
-                <p>
-                  Taught weekly recitations for 20+ master's students with Python and NumPy
-                  demonstrations of the singular value decomposition, Gram&ndash;Schmidt, and least
-                  squares, and resolved 50+ technical questions on Ed Discussion.
-                </p>
-              </div>
-            </li>
-
-            <li class="position">
-              <p class="position-when">Jan 2024&ndash;Mar 2025</p>
-              <div class="position-body">
-                <h3>Head of Research, Undergraduate Economics Association</h3>
-                <p class="position-where">University of California, Berkeley</p>
-                <p>
-                  Led biweekly research workshops for 30+ undergraduates covering OLS, IV,
-                  difference-in-differences, and regression discontinuity in R and Stata, and mentored
-                  semester-long projects from identification through write-up.
-                </p>
-              </div>
-            </li>
-
-            <li class="position">
-              <p class="position-when">Mar 2024</p>
-              <div class="position-body">
-                <h3>Competitor, Econometrics Game</h3>
-                <p class="position-where">University of Chicago</p>
-                <p>
-                  Selected as one of a four-person team &mdash; with two LSE students and one from UC
-                  Berkeley &mdash; for a 48-hour empirical research competition, presenting to a panel
-                  that included a Nobel Laureate in Economics.
-                </p>
-              </div>
-            </li>
-          </ol>
-        </section>
-
-        <!-- ─────────────── 06 · CONTACT ─────────────── -->
-        <section id="contact" class="section section-last">
-          <h2 class="section-head">
-            <span class="section-num">06</span>
-            <span class="section-title">Contact</span>
-            <span class="section-rule" aria-hidden="true"></span>
-          </h2>
-
-          <p class="contact-lede">
-            I am glad to hear from researchers working on related questions, and from anyone who
-            wants a draft, a replication package, or the code behind a result on this page.
-          </p>
-
-          <ul class="contact-list">
-            <li>
-              <span class="contact-key">Email</span>
-              <a href="mailto:minjaeseo@uchicago.edu">minjaeseo@uchicago.edu</a>
-            </li>
-            <li>
-              <span class="contact-key">Alternate</span>
-              <a href="mailto:ppori34@berkeley.edu">ppori34@berkeley.edu</a>
-            </li>
-            <li>
-              <span class="contact-key">Code</span>
-              <a href="https://github.com/minjaeseo6603" rel="noreferrer">github.com/minjaeseo6603</a>
-            </li>
-            <li>
-              <span class="contact-key">Profile</span>
-              <a href="https://www.linkedin.com/in/minjae-seo-6915b31b5/" rel="noreferrer">LinkedIn</a>
-            </li>
-            <li>
-              <span class="contact-key">CV</span>
-              <a href="assets/docs/Seo_Minjae_CV.pdf">Curriculum vitae (PDF)</a>
-            </li>
-          </ul>
-        </section>
-
-        <footer class="site-footer">
-          <p>Minjae Seo &middot; University of Chicago &middot; Last updated August 2026</p>
-        </footer>
-      </main>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Minjae Seo’s research, professional experience, and programming portfolio.">
+<title>Minjae Seo | Research & Data Portfolio</title>
+<link rel="icon" href="assets/images/favicon-32x32.png" type="image/png">
+<style>
+:root{color-scheme:light;--bg:#f6f7f3;--surface:#fff;--ink:#192825;--muted:#4b5d56;--line:#d9e2da;--accent:#175342;--mint:#e8f1eb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #21795e;outline-offset:4px}
+.wrap{width:min(1080px,calc(100% - 3rem));margin-inline:auto}
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+.top{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:.75rem 2rem;flex-wrap:wrap}
+.brand{font-weight:750;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:clamp(.8rem,3vw,2rem);flex-wrap:wrap}
+nav a{font-weight:600;font-size:.94rem;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--accent);color:#fff}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(9rem,21vw,12rem);align-items:center;gap:2.5rem;padding-block:clamp(2.4rem,6vw,5rem)}
+.hero h1{font:500 clamp(3.1rem,8vw,6rem)/.99 Georgia,serif;letter-spacing:-.057em;margin:0 0 1rem}
+.hero p{font-size:clamp(1.05rem,2vw,1.25rem);color:#e4f2e9;max-width:38rem;margin:0}
+.portrait{width:100%;height:auto;display:block;border-radius:1rem;border:1px solid #93b8a5}
+.hero-action{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.4rem;margin-top:1.5rem}
+.hero-action a{color:#fff;font-weight:650}
+.hero-action .button{background:#fff;color:var(--accent);padding:.55rem .95rem;border-radius:.45rem;text-decoration:none}
+.hero-action .button:hover{background:#dceee3}
+.hero :focus-visible{outline-color:#fff}
+main{padding:3rem 0 4rem}
+section{scroll-margin-top:1rem}
+section+section{margin-top:3.5rem}
+h2{font:500 clamp(2rem,4.5vw,2.85rem)/1.1 Georgia,serif;letter-spacing:-.037em;margin:0 0 1rem}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.1rem 1.2rem 1.15rem}
+.card h3{margin:.45rem 0;font-size:1.12rem;line-height:1.32;letter-spacing:-.015em}
+.topic{font-size:.875rem;font-weight:700;color:var(--accent)}
+.card p{color:var(--muted);margin:0 0 .85rem}
+.card a{margin-top:auto;font-weight:650;font-size:.91rem;width:fit-content}
+.abstracts{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:0 1.3rem}
+details+details{border-top:1px solid var(--line)}
+details:target{background:var(--mint)}
+summary{display:list-item;cursor:pointer;padding:1rem .35rem;font-weight:700;line-height:1.4}
+summary::marker{color:var(--accent)}
+summary:hover{color:var(--accent)}
+details p{margin:0 .35rem 1rem;color:var(--muted);max-width:76ch}
+.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;padding:1.25rem;background:var(--mint);border:1px solid var(--line);border-radius:.75rem}
+.cv-grid h3{font-size:1rem;margin:0 0 .5rem}
+.cv-grid p{margin:.35rem 0;color:var(--muted)}
+.cv-grid a{font-weight:650}
+nav{gap:.55rem clamp(.75rem,2.2vw,1.6rem)}
+.about-grid,.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.about-grid{grid-template-columns:minmax(0,1fr) minmax(12rem,.42fr);align-items:center;gap:1.25rem}
+.about-grid p{margin:.65rem 0;color:var(--muted);max-width:67ch}
+.profile-link{display:flex;flex-direction:column;gap:.15rem;background:var(--mint);padding:1rem 1.2rem;border-radius:.75rem;border:1px solid var(--line);text-decoration:none}
+.profile-link:hover strong{text-decoration:underline}
+.profile-link span{color:var(--muted);font-size:.9rem}
+.highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:.75rem;background:var(--surface);margin:1.5rem 0 0}
+.highlights div{padding:.85rem 1.15rem}
+.highlights div+div{border-left:1px solid var(--line)}
+.highlights dt{font:500 clamp(1.4rem,3vw,2.1rem)/1.2 Georgia,serif;color:var(--accent)}
+.highlights dd{margin:.3rem 0 0;color:var(--muted);font-size:.9rem}
+.experience-column{border:1px solid var(--line);border-radius:.75rem;background:var(--surface);padding:1.1rem 1.2rem}
+.experience-column h3{font-size:1.15rem;margin:0 0 .55rem;color:var(--accent)}
+.role{padding:.8rem 0}
+.role+.role{border-top:1px solid var(--line)}
+.role:last-child{padding-bottom:0}
+.role h4{font-size:1rem;margin:0}
+.role p{margin:.28rem 0 0;color:var(--muted)}
+.role .role-title{font-size:.88rem;font-weight:600}
+.section-link{margin:.85rem 0 0;font-weight:650}
+footer{border-top:1px solid var(--line);padding:1.6rem 0 2rem;background:var(--surface)}
+footer h2{font-size:1.6rem;margin-bottom:.55rem}
+.social-links{display:flex;flex-wrap:wrap;gap:.4rem 1.15rem}
+@media(max-width:670px){.about-grid,.experience-grid{grid-template-columns:1fr}.highlights{grid-template-columns:1fr}.highlights div+div{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:790px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.wrap{width:calc(100% - 2rem)}.top{padding-block:.7rem}.hero-grid{grid-template-columns:1fr 4.7rem;gap:.85rem;align-items:start}.hero h1{font-size:clamp(2.6rem,10vw,3.45rem)}.projects,.cv-grid{grid-template-columns:1fr}main{padding-top:2rem}section+section{margin-top:2.6rem}.abstracts{padding-inline:.85rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#top">Minjae Seo</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#programming">Programming</a>
+      <a href="#cv">CV</a>
+      <a href="#social">Social</a>
+    </nav>
+  </div>
+</header>
+<div id="top" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Minjae Seo</h1>
+      <p>Quantitative research and programming across public policy, population health, and labor markets.</p>
+      <div class="hero-action">
+        <a class="button" href="#projects">View projects</a>
+        <a href="files/Minjae_Seo_Research_CV.pdf">CV (PDF)</a>
+      </div>
     </div>
+    <img class="portrait" src="images/profile.jpg" width="600" height="600" alt="Minjae Seo">
+  </div>
+</div>
+<main class="wrap">
+  <section id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div>
+        <h2 id="about-heading">About me</h2>
+        <p>I am an M.A. student in Public Policy Studies at the University of Chicago Harris School of Public Policy. I earned my B.A. in Statistics at UC Berkeley. My work combines applied econometrics, statistical programming, and reproducible data workflows to study how policies affect people and firms.</p>
+      </div>
+      <a class="profile-link" href="#cv"><strong>Research CV</strong><span>Education, research, and teaching</span></a>
+    </div>
+    <dl class="highlights">
+      <div><dt>30</dt><dd>Automated checks for World Bank experimental data</dd></div>
+      <div><dt>14.5 million</dt><dd>Firm–occupation–month observations linked for AI and hiring research</dd></div>
+      <div><dt>48 industries</dt><dd>Covered in a Python pipeline linking insider filings to stock returns</dd></div>
+    </dl>
+  </section>
 
-    <script src="script.js"></script>
-  </body>
+  <section id="experience" aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience</h2>
+    <div class="experience-grid">
+      <div class="experience-column" id="industry">
+        <h3>Industry &amp; applied research</h3>
+        <article class="role"><h4>World Bank</h4><p class="role-title">Research Analyst Intern · Since June 2026</p><p>Analyzed randomized tax reminders in Pakistan with Stata and built validation checks to trace reported outcomes back to administrative records.</p></article>
+        <article class="role"><h4>YCX</h4><p class="role-title">AI Intern · March–May 2025</p><p>Built a screening workflow using language-model agents and combined web and corporate filing data for business due diligence.</p></article>
+        <article class="role"><h4>Global Key Advisors</h4><p class="role-title">Quantitative Research Intern · July 2024–March 2025</p><p>Linked SEC Form 4 disclosures, CRSP returns, and Refinitiv data in Python. Measured abnormal returns around filing dates and backtested industry portfolios.</p></article>
+      </div>
+      <div class="experience-column" id="research">
+        <h3>Research experience</h3>
+        <article class="role"><h4>UChicago Embodying Race(ism) Lab</h4><p class="role-title">Research Assistant · Since October 2026</p><p>Review county indicators of housing, education, employment, and governance for a study of disparities in maternal and child health.</p></article>
+        <article class="role"><h4>University of Chicago Booth School of Business</h4><p class="role-title">Research Assistant · January–June 2026</p><p>Cross-checked citation rankings in Python and Stata and wrote SQL extracts that could be rerun by state and year.</p></article>
+        <article class="role"><h4>UC Berkeley</h4><p class="role-title">Research Assistant · January 2024–February 2025</p><p>Built a city-level thermal comfort dataset and used regression discontinuity in R to study China's district heating policy at the Huai River boundary.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Selected projects</h2>
+    <div class="projects">
+      <article class="card"><span class="topic">Biostatistics</span><h3>Physician-office density, poverty, and preterm birth</h3><p>How does weighting births or counties change what we learn about local healthcare access?</p><a href="#preterm">Read abstract</a></article>
+      <article class="card"><span class="topic">Causal inference</span><h3>Adaptive model selection in double machine learning</h3><p>How does estimating the first stage affect the choice of a continuous dose-response model?</p><a href="#dml">Read abstract</a></article>
+      <article class="card"><span class="topic">Labor economics</span><h3>AI exposure, firm size, and U.S. job postings</h3><p>Did hiring demand for AI-exposed occupations change differently at large and small firms?</p><a href="#ai">Read abstract</a></article>
+      <article class="card"><span class="topic">Statistical methods</span><h3>Bounds on treatment-effect variation and the share harmed</h3><p>What can a randomized study tell us about individual responses when only one outcome is observed per person?</p><a href="#bounds">Read abstract</a></article>
+      <article class="card"><span class="topic">Development economics</span><h3>Filing Without Substance</h3><p>How do randomized tax reminders change the types of returns people and firms submit?</p><a href="#filing">Read abstract</a></article>
+    </div>
+  </section>
+  <section id="abstracts" aria-labelledby="abstracts-heading">
+    <h2 id="abstracts-heading">Working paper abstracts</h2>
+    <div class="abstracts">
+      <details id="preterm">
+        <summary>Physician-office density, county poverty, and preterm birth</summary>
+        <p>This study uses CDC WONDER singleton birth counts from 578 identifiable U.S. counties in 2018 to examine whether county poverty modifies the association between physician-office density and preterm birth. Giving each birth equal weight and giving each county equal weight answer different questions. Evidence of effect modification was limited for the birth-weighted comparison and sensitive to adjustment and inference for the equal-county comparison. Sensitivity analyses examined the inclusion of state-level counts for smaller counties and the suppression of small outcome counts.</p>
+      </details>
+      <details id="dml">
+        <summary>Adaptive Sieve Selection in Double Machine Learning for Continuous Treatments</summary>
+        <p>This paper studies how errors in first-stage regressions affect the choice of a dose-response curve in double machine learning. In one simulation setting with 4,000 observations per replicate, nominal 95% intervals for a fixed dose contrast covered the truth in 93.5% of replications with a prespecified cubic model and 76.5% after Bayesian information criterion selection. The analysis examines how model selection affects inference for an empirical quantity a researcher wants to report.</p>
+      </details>
+      <details id="ai">
+        <summary>AI exposure, firm size, and U.S. job postings</summary>
+        <p>This study links job postings, employer financial data, and occupational AI exposure measures in a panel of 14.5 million firm-occupation-month observations. A triple-difference analysis compares changes in posting activity after ChatGPT's release across firm sizes and occupations. The estimated cross-size difference was near zero in the specification that accounted for firm-month and occupation-month shocks. The outcome measures posting activity, with occupational exposure used as a proxy for potential exposure to AI.</p>
+      </details>
+      <details id="bounds">
+        <summary>Bounds on treatment-effect variance and the share harmed</summary>
+        <p>Random assignment identifies the outcome distributions under treatment and control. The joint distribution of the two potential outcomes remains unknown. This project derives bounds on individual treatment-effect variance and on the fraction of people whose outcome could worsen, given the observed marginal distributions. R examples illustrate how much the bounds can reveal across different outcome distributions.</p>
+      </details>
+      <details id="filing">
+        <summary>Filing Without Substance</summary>
+        <p>This study analyzes two randomized tax-reminder campaigns in Pakistan. It measures changes in zero-liability, refund-only, and positive-liability filing on the full randomized sample. The estimated increase in corporate filing for the most responsive reminder arm was driven largely by returns declaring no liability. The analysis illustrates why changes in the composition of filings matter when evaluating a compliance intervention.</p>
+      </details>
+    </div>
+  </section>
+  <section id="programming" aria-labelledby="programming-heading">
+    <h2 id="programming-heading">Programming</h2>
+    <div class="projects">
+      <article class="card"><h3>Data engineering</h3><p>Python, pandas, and SQL for linking records, building analysis datasets, and making extracts recoverable by batch.</p></article>
+      <article class="card"><h3>Statistical computing</h3><p>R, Stata, NumPy, and scikit-learn for policy evaluation, simulations, and model diagnostics.</p></article>
+      <article class="card"><h3>Reproducible reporting</h3><p>Git, Quarto, and LaTeX for documented analysis workflows, figures, and research reports.</p></article>
+    </div>
+    <p class="section-link"><a href="https://github.com/minjaeseo6603?tab=repositories">Browse GitHub repositories</a></p>
+  </section>
+  <section id="cv" aria-labelledby="cv-heading">
+    <h2 id="cv-heading">Curriculum vitae</h2>
+    <div class="cv-grid">
+      <div>
+        <h3>Education</h3>
+        <p><strong>University of Chicago, Harris School of Public Policy</strong><br>M.A. in Public Policy Studies, expected June 2027</p>
+        <p><strong>University of California, Berkeley</strong><br>B.A. in Statistics, December 2024</p>
+      </div>
+      <div>
+        <h3>Research experience</h3>
+        <p>World Bank, UChicago Booth, and the Embodying Race(ism) Lab.</p>
+        <a href="files/Minjae_Seo_Research_CV.pdf">Download research CV (PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="social">
+  <div class="wrap">
+    <h2>Social &amp; contact</h2>
+    <div class="social-links">
+      <a href="mailto:minjaeseo@uchicago.edu">Email</a>
+      <a href="https://github.com/minjaeseo6603">GitHub</a>
+      <a href="https://www.linkedin.com/in/minjae-seo-6915b31b5/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+<script>
+  function revealAbstract() {
+    const id = location.hash.slice(1);
+    const abstract = document.getElementById(id);
+    if (abstract instanceof HTMLDetailsElement) {
+      abstract.open = true;
+      abstract.scrollIntoView({ block: 'start' });
+    }
+  }
+  window.addEventListener('hashchange', revealAbstract);
+  revealAbstract();
+</script>
+</body>
 </html>
